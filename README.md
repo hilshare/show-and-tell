@@ -18,6 +18,9 @@ is public. Open a pull request that adds a section to the bottom of [draft.md](d
 Two to four sentences on what it does and why it's cool.
 ```
 
+No need to clone anything: [edit draft.md right in your browser](https://github.com/hilshare/show-and-tell/edit/main/draft.md),
+and GitHub makes the fork and the pull request for you.
+
 The run link has to be a passed HILShare run of that repo, so every figure in it came from a real
 board. Not your project? Say who made it. I might trim your text a little when I publish.
 
